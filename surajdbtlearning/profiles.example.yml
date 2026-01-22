@@ -1,0 +1,19 @@
+surajdbtlearning:
+  target: dev
+  outputs:
+    dev:
+      type: databricks
+      catalog: dbt_learn_dev
+      host: YOUR_DATABRICKS_HOST  # e.g., dbc-xxxxx-xxxx.cloud.databricks.com
+      http_path: YOUR_HTTP_PATH  # e.g., /sql/1.0/warehouses/xxxxx
+      schema: default
+      threads: 1
+      token: YOUR_DATABRICKS_TOKEN  # Use environment variable: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+    prod:
+      type: databricks
+      catalog: dbt_learn_prod
+      host: YOUR_DATABRICKS_HOST
+      http_path: YOUR_HTTP_PATH
+      schema: default
+      threads: 1
+      token: YOUR_DATABRICKS_TOKEN

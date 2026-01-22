@@ -1,4 +1,29 @@
-
+# DBT artifacts
 target/
 dbt_packages/
 logs/
+*.log
+
+# Profiles with credentials 
+profiles.yml
+
+# Python
+__pycache__/
+*.py[oc]
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DBT compilation artifacts
+*.compiled.sql
+
+# Partial parse file
+partial_parse.msgpack

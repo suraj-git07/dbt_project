@@ -8,3 +8,31 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+env/
+ENV/
+
+# DBT
+target/
+dbt_packages/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables and credentials
+.env
+.env.local
+profiles.yml
+
+# Python lock files (optional - some prefer to commit this)
+uv.lock
