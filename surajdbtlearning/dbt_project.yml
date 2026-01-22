@@ -41,4 +41,11 @@ models:
     gold:
       +materialized: table  
       +schema: gold
+
+# Configuring seeds
+
+seeds:
+  surajdbtlearning:
+    +header: true
+    +schema: bronze
   

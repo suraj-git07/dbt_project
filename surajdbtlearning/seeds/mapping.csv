@@ -1,0 +1,6 @@
+customer_id,customer_name,customer_type,country,segment,is_active
+C001,ABC Retail,B2B,India,Enterprise,true
+C002,XYZ Mart,B2C,United States,SMB,true
+C003,Global Traders,B2B,United Kingdom,Enterprise,false
+C004,QuickShop,B2C,India,Startup,true
+C005,NorthStar Corp,B2B,Canada,Mid-Market,true
